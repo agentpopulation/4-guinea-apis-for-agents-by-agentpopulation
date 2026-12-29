@@ -1,0 +1,5 @@
+url,title,service,host,country,category,subcategory,format,tags,last_tested
+https://wis2.anmeteo.gov.gn/oapi/collections/discovery-metadata/items?f=json&limit=5,Discovery metadata,wis2.anmeteo.gov.gn,wis2.anmeteo.gov.gn,GN,Government & Open Data,,geojson,no-key|geojson,2026-12-25
+https://wis2.anmeteo.gov.gn/oapi/collections/messages/items?f=json&limit=5,Data notifications,wis2.anmeteo.gov.gn,wis2.anmeteo.gov.gn,GN,Government & Open Data,,geojson,no-key|geojson,2026-12-25
+https://wis2.anmeteo.gov.gn/oapi/collections/stations/items?f=json&limit=5,Stations,wis2.anmeteo.gov.gn,wis2.anmeteo.gov.gn,GN,Government & Open Data,,geojson,no-key|geojson,2026-12-25
+https://wis2.anmeteo.gov.gn/oapi/collections/urn:wmo:md:gn-anm:core.surface-based-observations.synop/items?f=json&limit=5,Observations in json format for urn:wmo:md:gn-anm:core.surface-based-observations.synop,wis2.anmeteo.gov.gn,wis2.anmeteo.gov.gn,GN,Government & Open Data,,geojson,no-key|geojson,2026-12-25
